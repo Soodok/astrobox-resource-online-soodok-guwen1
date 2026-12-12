@@ -1,0 +1,67 @@
+{
+  "item": {
+    "id": "online.soodok.guwen",
+    "restype": "quick_app",
+    "name": "古汉语词典",
+    "description": "古汉语词典 · 手环上的文言速查\n\n打今义，出古字\n手环打不出生僻古字，所以本款反过来查：您打今天的说法，它给对应的古字。\n打「死」→ 殁、薨、殍　　打「你」→ 汝、若、尔\n\n8,101 条，带书证引用\n高考 120 实词 + 18 虚词逐条精解，另按汉典 CC0 字库补足常用字。\n每条给释义分项、例句原句、出处篇名与易错辨析。\n「殁，终也——《广雅·释诂四》」「伯乐既殁兮——《史记》」\n\n康熙字典、说文解字也在\n常用字附康熙字典条目与说文说解，追字源、辨字形不用另找书。\n\n完全离线\n不联网、不占手机、不弹广告，装上就能用。\n\n试用码 367017 · ￥3.5 一次性买断\n购买：https://ifdian.net/a/114514soodok",
+    "preview": [
+      "media/展示卡-1.png",
+      "media/展示卡-2.png",
+      "media/展示卡-3.png",
+      "media/展示卡-4.png"
+    ],
+    "icon": "media/图标-192.png",
+    "cover": "media/头图-1200x800.png",
+    "author": [
+      {
+        "name": "Soodok",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电购买",
+      "url": "https://ifdian.net/item/9533244ef61c11f1992d52540083324c",
+      "icon": "Money"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/online.soodok.guwen.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/online.soodok.guwen.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/online.soodok.guwen.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/online.soodok.guwen.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/online.soodok.guwen.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/online.soodok.guwen.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/online.soodok.guwen.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
